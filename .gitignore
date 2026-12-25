@@ -1,0 +1,6 @@
+/results/experiment-**/*
+/results/security-**/*
+/vm/images/noble-server-**
+/vm/images/SHA**
+/vm/disks/benchmark-vm.qcow2
+/vm/cloud-init/*

@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VM vs Docker | Cloud Computing Lab</title>
+    <style>
+        * { box-sizing: border-box; }
+
+        body {
+            margin: 0;
+            background: #0f172a;
+            color: #f8fafc;
+            font-family: Arial, sans-serif;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            padding: 40px 24px;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: #94a3b8;
+            font-size: 13px;
+            letter-spacing: 1px;
+        }
+
+        .online { color: #34d399; }
+
+        .hero { padding: 60px 0 25px; }
+
+        .tag {
+            color: #60a5fa;
+            font-size: 12px;
+            letter-spacing: 2px;
+        }
+
+        h1 {
+            font-size: clamp(32px, 5vw, 52px);
+            line-height: 1.15;
+            margin: 16px 0;
+        }
+
+        .accent { color: #60a5fa; }
+
+        p {
+            color: #94a3b8;
+            line-height: 1.7;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 16px;
+            margin: 30px 0;
+        }
+
+        .card {
+            padding: 24px;
+            background: #1e293b;
+            border: 1px solid #334155;
+            border-radius: 10px;
+        }
+
+        .value {
+            font-size: 30px;
+            color: #60a5fa;
+            margin-bottom: 8px;
+        }
+
+        .team {
+            padding: 20px 0;
+            border-top: 1px solid #334155;
+        }
+
+        footer {
+            border-top: 1px solid #334155;
+            padding: 20px 0;
+            text-align: center;
+            color: #94a3b8;
+            font-size: 12px;
+        }
+
+        @media (max-width: 480px) {
+            .card { padding: 16px; }
+            header { font-size: 10px; }
+        }
+    </style>
+</head>
+<body>
+<main class="container">
+
+    <header>
+        <span>UIU / CLOUD COMPUTING LAB</span>
+        <span class="online">● ONLINE</span>
+    </header>
+
+    <section class="hero">
+        <div class="tag">VIRTUALIZATION RESEARCH</div>
+
+        <h1>Virtual Machines<br>
+            <span class="accent">vs Docker Containers</span>
+        </h1>
+
+        <p>
+            An experimental comparison of performance,
+            resource efficiency and virtualization
+            technologies in cloud computing.
+        </p>
+    </section>
+
+    <section class="grid">
+        <div class="card">
+            <div class="value">05</div>
+            Performance metrics
+        </div>
+
+        <div class="card">
+            <div class="value">05</div>
+            Runs per experiment
+        </div>
+
+        <div class="card">
+            <div class="value">02</div>
+            CPU allocation
+        </div>
+
+        <div class="card">
+            <div class="value">2 GiB</div>
+            Memory allocation
+        </div>
+    </section>
+
+    <section class="team">
+        <h2>Research Team</h2>
+        <p>
+            Istiak Ahmed — 011211022<br>
+            Sayed Bin Fahad — 011221469
+        </p>
+
+        <p>
+            Course Teacher: Mr. Md. Mushfiqul Haque Omi
+        </p>
+    </section>
+
+    <footer>
+        United International University |
+        Department of CSE | 2026
+    </footer>
+
+</main>
+</body>
+</html>
